@@ -1,0 +1,10 @@
+#include <iostream> 
+using namespace std;
+int main() {
+cout << "1. my name is Sonam I'm so happy Because I will become a programmer. \n"
+     << "2. My hobbies are modifying game systems and changing their environments.\n"
+     << "3. and i love gta sa I love it so much because it's my first game in my life. \n"
+     << "4.I believe I can be a famous programmer in the future. \n"
+     << "5. One of my biggest dreams is to create my own game." << endl;
+return 0;
+}
